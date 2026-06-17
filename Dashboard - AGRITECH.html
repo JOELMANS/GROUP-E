@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<!-- saved from url=(0035)http://localhost/agritech/index.php -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - AGRITECH</title>
+    <link href="./Dashboard - AGRITECH_files/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./Dashboard - AGRITECH_files/bootstrap-icons.css">
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-success">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="http://localhost/agritech/index.php">🌾 AGRITECH</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav me-auto">
+                <li class="nav-item"><a class="nav-link active" href="http://localhost/agritech/index.php"><i class="bi bi-speedometer2"></i> Dashboard</a></li>
+                <li class="nav-item"><a class="nav-link" href="http://localhost/agritech/farmers.php"><i class="bi bi-person-plus"></i> Register Farmer</a></li>
+                <li class="nav-item"><a class="nav-link" href="http://localhost/agritech/records.php"><i class="bi bi-pencil-square"></i> Record Submission</a></li>
+                <li class="nav-item"><a class="nav-link" href="http://localhost/agritech/inventory.php"><i class="bi bi-box-seam"></i> Inventory</a></li>
+                <li class="nav-item"><a class="nav-link" href="http://localhost/agritech/sales.php"><i class="bi bi-cash-stack"></i> Sales</a></li>
+                <li class="nav-item"><a class="nav-link" href="http://localhost/agritech/export.php" target="_blank"><i class="bi bi-download"></i> Export JSON</a></li>
+            </ul>
+            <ul class="navbar-nav">
+                <li class="nav-item"><span class="navbar-text text-light me-3">👋 james</span></li>
+                <li class="nav-item"><a class="nav-link btn btn-outline-light btn-sm px-3" href="http://localhost/agritech/logout.php"><i class="bi bi-box-arrow-right"></i> Logout</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- ===== MAIN CONTENT ===== -->
+<div class="container mt-4">
+
+    
+    <!-- SDG CARD -->
+    <div class="row mb-4">
+        <div class="col-md-12">
+            <div class="card border-success">
+                <div class="card-body">
+                    <h4 class="card-title text-success">🌍 Supporting Sierra Leone's Farmers</h4>
+                    <p class="card-text">
+                        <strong>Problem:</strong> Over 60% of smallholder farmers in Sierra Leone lack access to timely agricultural information.
+                        <br>
+                        <strong>Solution:</strong> AGRITECH provides a complete farm management system to track farmers, production, inventory, and sales.
+                        <br>
+                        <strong>SDGs:</strong> 
+                        <span class="badge bg-success">SDG 2: Zero Hunger</span>
+                        <span class="badge bg-primary">SDG 1: No Poverty</span>
+                        <span class="badge bg-warning text-dark">SDG 8: Decent Work</span>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- STATISTICS CARDS -->
+    <div class="row mb-4">
+        <div class="col-md-3">
+            <div class="card text-white bg-success">
+                <div class="card-body text-center">
+                    <h1 class="display-4">0</h1>
+                    <h6>Farmers Registered</h6>
+                    <i class="bi bi-people fs-3"></i>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card text-white bg-primary">
+                <div class="card-body text-center">
+                    <h1 class="display-4">0</h1>
+                    <h6>Production Records</h6>
+                    <i class="bi bi-file-text fs-3"></i>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card text-white bg-warning text-dark">
+                <div class="card-body text-center">
+                    <h1 class="display-4">0</h1>
+                    <h6>Sales Transactions</h6>
+                    <i class="bi bi-cash-stack fs-3"></i>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card text-white bg-danger">
+                <div class="card-body text-center">
+                    <h1 class="display-4">$0</h1>
+                    <h6>Total Revenue</h6>
+                    <i class="bi bi-coin fs-3"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- RECENT ACTIVITY -->
+    <div class="row">
+        <div class="col-md-6">
+            <div class="card shadow-sm">
+                <div class="card-header bg-secondary text-white">
+                    <h5><i class="bi bi-people"></i> Recent Farmers</h5>
+                </div>
+                <div class="card-body">
+                                                            <p class="text-muted text-center">No farmers registered yet.</p>
+                                    </div>
+            </div>
+        </div>
+        <div class="col-md-6">
+            <div class="card shadow-sm">
+                <div class="card-header bg-secondary text-white">
+                    <h5><i class="bi bi-clock-history"></i> Recent Sales</h5>
+                </div>
+                <div class="card-body">
+                                                            <p class="text-muted text-center">No sales recorded yet.</p>
+                                    </div>
+            </div>
+        </div>
+    </div>
+
+    
+</div>
+
+<!-- ===== FOOTER ===== -->
+<footer class="bg-dark text-white text-center py-3 mt-5">
+    <div class="container">
+        <small>© 2026 AGRITECH - MIT License | Built for Sierra Leone | SDG 2, 1, 8</small>
+    </div>
+</footer>
+
+
+</body></html>

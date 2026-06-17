@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<!-- saved from url=(0035)http://localhost/agritech/sales.php -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sales - AGRITECH</title>
+    <link href="./Sales - AGRITECH_files/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./Sales - AGRITECH_files/bootstrap-icons.css">
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-success">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="http://localhost/agritech/index.php">🌾 AGRITECH</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav me-auto">
+                <li class="nav-item"><a class="nav-link" href="http://localhost/agritech/index.php"><i class="bi bi-speedometer2"></i> Dashboard</a></li>
+                <li class="nav-item"><a class="nav-link" href="http://localhost/agritech/farmers.php"><i class="bi bi-person-plus"></i> Register Farmer</a></li>
+                <li class="nav-item"><a class="nav-link" href="http://localhost/agritech/records.php"><i class="bi bi-pencil-square"></i> Record Submission</a></li>
+                <li class="nav-item"><a class="nav-link" href="http://localhost/agritech/inventory.php"><i class="bi bi-box-seam"></i> Inventory</a></li>
+                <li class="nav-item"><a class="nav-link active" href="http://localhost/agritech/sales.php"><i class="bi bi-cash-stack"></i> Sales</a></li>
+                <li class="nav-item"><a class="nav-link" href="http://localhost/agritech/export.php" target="_blank"><i class="bi bi-download"></i> Export JSON</a></li>
+            </ul>
+            <ul class="navbar-nav">
+                <li class="nav-item"><span class="navbar-text text-light me-3">👋 james</span></li>
+                <li class="nav-item"><a class="nav-link btn btn-outline-light btn-sm px-3" href="http://localhost/agritech/logout.php"><i class="bi bi-box-arrow-right"></i> Logout</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- ===== MAIN CONTENT ===== -->
+<div class="container mt-4">
+
+    <!-- ===== STATISTICS CARDS ===== -->
+    <div class="row mb-4">
+        <div class="col-md-3">
+            <div class="card text-white bg-success">
+                <div class="card-body text-center">
+                    <h1 class="display-4">$0.00</h1>
+                    <h6>Total Revenue</h6>
+                    <i class="bi bi-cash-stack fs-3"></i>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card text-white bg-primary">
+                <div class="card-body text-center">
+                    <h1 class="display-4">0</h1>
+                    <h6>Total Quantity Sold</h6>
+                    <i class="bi bi-arrow-up-circle fs-3"></i>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card text-white bg-warning text-dark">
+                <div class="card-body text-center">
+                    <h1 class="display-4">0</h1>
+                    <h6>Transactions</h6>
+                    <i class="bi bi-receipt fs-3"></i>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card text-white bg-danger">
+                <div class="card-body text-center">
+                    <h1 class="display-4">$0.00</h1>
+                    <h6>Average Sale Value</h6>
+                    <i class="bi bi-bar-chart fs-3"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row">
+        <!-- LEFT: Add Sale Form -->
+        <div class="col-md-4">
+            <div class="card shadow-sm">
+                <div class="card-header bg-success text-white">
+                    <h5><i class="bi bi-cash-stack"></i> Record Sale</h5>
+                </div>
+                <div class="card-body">
+                                        <form method="POST">
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">Crop Name</label>
+                            <select name="crop_name" class="form-select" required="">
+                                <option value="">Select a crop...</option>
+                                                            </select>
+                                                        <small class="text-danger">⚠️ No crops found. <a href="http://localhost/agritech/records.php">Add a record</a> first!</small>
+                                                    </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">Quantity Sold</label>
+                            <input type="number" step="0.01" name="quantity_sold" class="form-control" placeholder="e.g., 50" required="">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">Unit</label>
+                            <select name="unit" class="form-select" required="">
+                                <option value="kg">kg</option>
+                                <option value="tons">tons</option>
+                                <option value="bags">bags</option>
+                                <option value="liters">liters</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">Price per Unit ($)</label>
+                            <input type="number" step="0.01" name="price_per_unit" class="form-control" placeholder="e.g., 2.50" required="">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">Buyer Name (Optional)</label>
+                            <input type="text" name="buyer_name" class="form-control" placeholder="e.g., Sierra Leone Marketing Board">
+                        </div>
+                        <button type="submit" name="add_sale" class="btn btn-success w-100">
+                            <i class="bi bi-check-circle"></i> Record Sale
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <!-- RIGHT: Sales History -->
+        <div class="col-md-8">
+            <div class="card shadow-sm">
+                <div class="card-header bg-secondary text-white d-flex justify-content-between">
+                    <h5><i class="bi bi-clock-history"></i> Sales History</h5>
+                    <span class="badge bg-light text-dark">0 sales</span>
+                </div>
+                <div class="card-body" style="max-height:500px; overflow-y:auto;">
+                                        <div class="text-center py-4">
+                        <i class="bi bi-cash-stack fs-1 text-muted"></i>
+                        <p class="text-muted mt-2">No sales recorded yet. Start selling!</p>
+                    </div>
+                                    </div>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<!-- ===== FOOTER ===== -->
+<footer class="bg-dark text-white text-center py-3 mt-5">
+    <div class="container">
+        <small>© 2026 AGRITECH - MIT License | Built for Sierra Leone</small>
+    </div>
+</footer>
+
+
+</body></html>
